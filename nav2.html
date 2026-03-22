@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Three Navbars</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:10px 20px;
+            background-color:#333;
+            color:white;
+            margin-bottom:20px;
+        }
+
+        .menu a{
+            color:white;
+            text-decoration:none;
+            margin:0 10px;
+        }
+
+        .search input{
+            padding:5px;
+        }
+
+        .logo{
+            width:40px;
+            height:40px;
+            background-color:white;
+            border-radius:50%;
+        }
+
+        .center{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex:1;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- 1️⃣ Search Left | Menu Center | Logo Right -->
+<div class="navbar">
+    
+    <div class="search">
+        <input type="text" placeholder="Search">
+    </div>
+
+    <div class="menu center">
+        <a href="#">Home</a>
+        <a href="#">Contact</a>
+        <a href="#">Blog</a>
+        <a href="#">About</a>
+    </div>
+
+    <div class="logo"></div>
+
+</div>
+
+

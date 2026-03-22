@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.teddy{
+    position:relative;
+    width:300px;
+    height:350px;
+}
+
+.head{
+    
+    width:120px;
+    height:120px;
+    background:rgb(157, 136, 136);
+    border:2px solid black;
+    border-radius:50%;
+    position:absolute;
+    top:0;
+    left:90px;
+}
+
+.ear{
+    width:80px;
+    height:80px;
+    background:rgb(27, 26, 26);
+    border:2px solid black;
+    border-radius:50%;
+    position:absolute;
+    top:-30px;
+}
+
+.ear.left{
+    left:-40px;
+}
+
+.ear.right{
+    right:-40px;
+}
+
+.eye{
+    width:15px;
+    height:15px;
+    background:black;
+    border-radius:50%;
+    position:absolute;
+    top:40px;
+}
+
+.eye.left{
+    left:30px;
+}
+
+.eye.right{
+    right:30px;
+}
+.mouth{
+    width:25px;
+    height:15px;
+    border:2px solid black;
+    border-radius:50%;
+    position:absolute;
+    bottom:30px;
+    left:45px;
+}
+.body{
+    width:160px;
+    height:160px;
+    background:brown;
+    border:2px solid black;
+    border-radius:50%;
+    position:absolute;
+    top:110px;
+    left:70px;
+}
+.leg{
+    width:110px;
+    height:110px;
+    background:rgb(199, 199, 81);
+    border:2px solid black;
+    border-radius:50%;
+    position:absolute;
+    bottom:0;
+}
+
+.leg.left{
+    left:10px;
+}
+
+.leg.right{
+    right:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="teddy">
+
+    <div class="head">
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+
+        <div class="mouth"></div>
+    </div>
+
+    <div class="body"></div>
+
+    <div class="leg left"></div>
+    <div class="leg right"></div>
+
+</div>
+
+</body>
+</html>
